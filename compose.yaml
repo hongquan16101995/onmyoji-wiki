@@ -1,0 +1,16 @@
+services:
+  mysql:
+    image: 'mysql:8.4'
+    container_name: onmyoji-mysql
+    environment:
+      MYSQL_DATABASE: onmyoji_wiki
+      MYSQL_USER: wiki_user
+      MYSQL_PASSWORD: wiki_pass
+      MYSQL_ROOT_PASSWORD: root_pass
+    ports:
+      - '3307:3306'
+    volumes:
+      - onmyoji-mysql-data:/var/lib/mysql
+
+volumes:
+  onmyoji-mysql-data:
