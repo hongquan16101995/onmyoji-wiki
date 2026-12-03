@@ -1,4 +1,4 @@
-package io.github.hongquan16101995.onmyoji_wiki;
+package io.github.hongquan16101995.onmyojiwiki;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
